@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+  <meta name="description" content="NEXUS GRID - Relie les circuits et résous des puzzles de logique.">
+  <title>NEXUS GRID - Energy Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">✦</span>
+        <div>
+          <h1>NEXUS GRID</h1>
+          <p>ENERGY PUZZLE</p>
+        </div>
+      </div>
+      <div class="level-badge">
+        NIVEAU <span id="level">1</span>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">MISSION ÉNERGÉTIQUE</p>
+      <h2>Reconnecte le réseau.</h2>
+      <p>Fais pivoter les circuits pour relier la source à la destination.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <span>POINTS</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span>MOUVEMENTS</span>
+        <strong id="moves">0</strong>
+      </div>
+      <div class="stat">
+        <span>RECORD</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+    <section class="game-panel">
+
+      <div class="game-heading">
+        <span>GRILLE DE CIRCUITS</span>
+        <span class="live-status">
+          <span class="live-dot"></span> EN LIGNE
+        </span>
+      </div>
+
+      <div class="legend">
+        <span>🟢 SOURCE</span>
+        <span>🔵 DESTINATION</span>
+      </div>
+
+      <div id="grid" class="grid" aria-label="Grille du puzzle"></div>
+
+      <p class="instruction">
+        Clique sur une case pour faire pivoter son circuit ↻
+      </p>
+
+      <div id="message" class="message" aria-live="polite">
+        Trouve le bon chemin énergétique !
+      </div>
+
+      <div class="actions">
+        <button id="resetBtn" class="secondary-btn">
+          ↻ Recommencer
+        </button>
+        <button id="hintBtn" class="primary-btn">
+          Voir un indice
+        </button>
+      </div>
+
+    </section>
+
+    <section class="how-to-play">
+      <h3>COMMENT JOUER ?</h3>
+      <p>1. Observe les connexions de chaque circuit.</p>
+      <p>2. Clique pour les faire pivoter.</p>
+      <p>3. Relie la source verte à la destination bleue.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 NEXUS GRID · THINK. CONNECT. WIN.</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
