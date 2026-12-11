@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -11,20 +10,13 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-
   <main class="app">
-
     <header class="topbar">
       <div class="brand">
         <span class="brand-icon">✦</span>
-        <div>
-          <h1>NEXUS GRID</h1>
-          <p>ENERGY PUZZLE</p>
-        </div>
+        <div><h1>NEXUS GRID</h1><p>ENERGY PUZZLE</p></div>
       </div>
-      <div class="level-badge">
-        NIVEAU <span id="level">1</span>
-      </div>
+      <div class="level-badge">NIVEAU <span id="level">1</span></div>
     </header>
 
     <section class="intro">
@@ -34,67 +26,45 @@
     </section>
 
     <section class="stats">
-      <div class="stat">
-        <span>POINTS</span>
-        <strong id="score">0</strong>
+      <div class="stat"><span>POINTS</span><strong id="score">0</strong></div>
+      <div class="stat"><span>MOUVEMENTS</span><strong id="moves">0</strong></div>
+      <div class="stat"><span>RECORD</span><strong id="best">0</strong></div>
+    </section>
+
+    <section class="progress-panel">
+      <div class="section-heading">
+        <h3>TA PROGRESSION</h3>
+        <span id="progressText">0 niveau terminé</span>
       </div>
-      <div class="stat">
-        <span>MOUVEMENTS</span>
-        <strong id="moves">0</strong>
-      </div>
-      <div class="stat">
-        <span>RECORD</span>
-        <strong id="best">0</strong>
-      </div>
+      <div id="levelMap" class="level-map" aria-label="Carte des niveaux"></div>
+      <p class="progress-note">Termine un niveau pour débloquer le suivant. Tes étoiles sont sauvegardées automatiquement.</p>
     </section>
 
     <section class="game-panel">
-
       <div class="game-heading">
         <span>GRILLE DE CIRCUITS</span>
-        <span class="live-status">
-          <span class="live-dot"></span> EN LIGNE
-        </span>
+        <span class="live-status"><span class="live-dot"></span> EN LIGNE</span>
       </div>
-
-      <div class="legend">
-        <span>🟢 SOURCE</span>
-        <span>🔵 DESTINATION</span>
-      </div>
-
+      <div class="legend"><span>🟢 SOURCE</span><span>🔵 DESTINATION</span></div>
       <div id="grid" class="grid" aria-label="Grille du puzzle"></div>
-
-      <p class="instruction">
-        Clique sur une case pour faire pivoter son circuit ↻
-      </p>
-
-      <div id="message" class="message" aria-live="polite">
-        Trouve le bon chemin énergétique !
-      </div>
-
+      <p class="instruction">Appuie sur une case pour faire pivoter son circuit ↻</p>
+      <div id="message" class="message" aria-live="polite">Trouve le bon chemin énergétique !</div>
+      <div id="starResult" class="star-result" aria-live="polite"></div>
       <div class="actions">
-        <button id="resetBtn" class="secondary-btn">
-          ↻ Recommencer
-        </button>
-        <button id="hintBtn" class="primary-btn">
-          Voir un indice
-        </button>
+        <button id="resetBtn" class="secondary-btn">↻ Recommencer</button>
+        <button id="hintBtn" class="primary-btn">Voir un indice</button>
       </div>
-
+      <button id="nextBtn" class="next-btn" hidden>Jouer le niveau suivant →</button>
     </section>
 
     <section class="how-to-play">
       <h3>COMMENT JOUER ?</h3>
       <p>1. Observe les connexions de chaque circuit.</p>
-      <p>2. Clique pour les faire pivoter.</p>
+      <p>2. Appuie pour les faire pivoter.</p>
       <p>3. Relie la source verte à la destination bleue.</p>
+      <p>4. Termine avec le moins de mouvements possible pour gagner 3 étoiles.</p>
     </section>
-
-    <footer>
-      <p>© 2026 NEXUS GRID · THINK. CONNECT. WIN.</p>
-    </footer>
-
+    <footer><p>© 2026 NEXUS GRID · THINK. CONNECT. WIN.</p></footer>
   </main>
-
 </body>
 </html>
